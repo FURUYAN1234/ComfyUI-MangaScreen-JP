@@ -1,8 +1,8 @@
 # MangaScreen JP — Japanese localization & original-size output / 日本語ローカライズ・原寸出力対応版
 
-[![Download MangaScreen JP ComfyUI workflow ZIP / MangaScreen JPをダウンロード](docs/assets/mangascreen-jp-download-banner.png)](https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP/releases/download/20261020174738/MangaScreen_JP_OriginalSize_20261020174738.zip)
+[![Download MangaScreen JP ComfyUI workflow ZIP / MangaScreen JPをダウンロード](docs/assets/mangascreen-jp-download-banner.png)](https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP/archive/refs/heads/main.zip)
 
-**Workflow package / ワークフロー配布ZIP:** Download and extract this package, then follow the installation instructions and model requirements in this README. / この配布ZIPをダウンロードして展開し、このREADMEの導入手順と必要なモデル・環境を確認してください。
+**Workflow package / ワークフロー配布ZIP:** Extract `ComfyUI-MangaScreen-JP-main.zip` and open `ComfyUI-MangaScreen-JP-main/`, then follow the installation instructions and model requirements in this README. / `ComfyUI-MangaScreen-JP-main.zip` を展開して `ComfyUI-MangaScreen-JP-main/` を開き、このREADMEの導入手順と必要なモデル・環境を確認してください。
 
 
 An unofficial derivative of [ashukae/ComfyUI-MangaScreen](https://github.com/ashukae/ComfyUI-MangaScreen), retaining the full Qwen-Image 2.1 Turbo 8-step workflow.
@@ -19,7 +19,7 @@ ashukae氏のMangaScreenを土台に、日本語操作と入力画像の原寸�
 
 ## Download / ダウンロード
 
-[Release 20261020174738](https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP/releases/tag/20261020174738) · [ZIP](https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP/releases/download/20261020174738/MangaScreen_JP_OriginalSize_20261020174738.zip)
+[Release notes 20261020174738 / 更新履歴 20261020174738](https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP/releases/tag/20261020174738) · [ZIP](https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP/archive/refs/heads/main.zip)
 
 ## Workflow and actual example / ワークフローと実作例
 
@@ -42,11 +42,12 @@ Install [comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlne
 
 ## Install / インストール
 
+The source ZIP opens in `ComfyUI-MangaScreen-JP-main/`. The checksum manifest is generated when building a release package. For a package containing `SHA256SUMS.json`, run `python verify_package.py .` before installing. / ソースZIPの展開先は `ComfyUI-MangaScreen-JP-main/` です。チェックサム一覧は配布パッケージのビルド時に生成されます。`SHA256SUMS.json` を含むパッケージは導入前に `python verify_package.py .` を実行します。
+
 Close/save the active workflow, extract the ZIP, then use the Python environment that runs ComfyUI.
 編集内容を保存してZIPを展開し、ComfyUI用のPythonで実行します。
 
 ~~~sh
-python verify_package.py .
 python install.py --comfyui /absolute/path/to/ComfyUI --sample
 python -m pip install -r requirements.txt
 ~~~
